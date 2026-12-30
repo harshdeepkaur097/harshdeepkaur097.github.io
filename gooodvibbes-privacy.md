@@ -1,4 +1,4 @@
-<h1>Goood Vibbes Privacy</h1>
+Goood Vibbes Privacy
 
 Last updated: 30 December 2026
 
